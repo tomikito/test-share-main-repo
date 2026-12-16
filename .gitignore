@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/slnx.sqlite
+/.vs/test-share-main-repo/FileContentIndex/603c7912-06cc-4c1a-a157-7c949644b152.vsidx
+/.vs/test-share-main-repo/FileContentIndex/66baff70-8d52-40f2-96f9-eeb9ed2a08a1.vsidx
+*.vsidx
